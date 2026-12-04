@@ -83,7 +83,6 @@ const Books = () => {
       <div className="matrix-page-background" aria-hidden="true">
         {Array.from({ length: 70 }, (_, column) => (
           <span className="matrix-page-column" key={column}>
-            アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミメモヤユヨラワABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789
           </span>
         ))}
       </div>
@@ -146,7 +145,7 @@ const Books = () => {
                           alt={book.title}
                         />
                       ) : (
-                        <div className="no-cover">No Cover</div>
+                        <div className="no-cover">No img</div>
                       )}
                       <div className="front-title">{book.title}</div>
                     </div>
